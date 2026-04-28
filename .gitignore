@@ -1,0 +1,28 @@
+# env files
+.env
+backend/.env
+frontend/.env
+
+# dependencies
+backend/vendor/
+frontend/node_modules/
+
+# nuxt build
+frontend/.nuxt/
+frontend/.output/
+frontend/dist/
+
+# laravel cache and logs
+backend/storage/logs/*.log
+backend/bootstrap/cache/*.php
+
+# backups
+_backup_comments/
+*.tar.gz
+*.sql
+bitter_database_backup.sql
+
+# editor files
+.idea/
+.vscode/
+.DS_Store
